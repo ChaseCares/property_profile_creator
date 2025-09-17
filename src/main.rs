@@ -523,7 +523,7 @@ async fn handle_form_submission(form: web::Form<FormData>) -> HttpResponse {
         }
 
         if (!url.starts_with("http://") && !url.starts_with("https://"))
-            || !url.contains("compass.com/listing/")
+            || !url.contains("compass.com/")
         {
             report(&tx, "Invalid Compass listing URL.", ReportType::Error).await;
             return;
